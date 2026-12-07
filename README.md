@@ -97,11 +97,6 @@
 
 
 <br></br>
-## Most Used Languages
-
-![Top Languages](https://github-readme-stats-git-masterrstaa-ricka.vercel.app/api/top-langs/?username=mHasan1037&layout=compact&langs_count=10&theme=tokyonight)
-
-<br></br>
 <h3 style="margin: 10px 0">Portfolio: <a href="https://mhasan1037.github.io/portfolio/">https://mhasan1037.github.io/portfolio/</a></h3>
 <h3>Recent Projects:-</h3>
 <p>1. Real-Time Chat & Social App: <a href="https://chat-app-frontend-eight-woad.vercel.app/" target="_blank">https://chat-app-frontend-eight-woad.vercel.app/</a></p>
