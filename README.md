@@ -97,6 +97,9 @@
 
 
 <br></br>
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact)
+
+<br></br>
 <h3 style="margin: 10px 0">Portfolio: <a href="https://mhasan1037.github.io/portfolio/">https://mhasan1037.github.io/portfolio/</a></h3>
 <h3>Recent Projects:-</h3>
 <p>1. Real-Time Chat & Social App: <a href="https://chat-app-frontend-eight-woad.vercel.app/" target="_blank">https://chat-app-frontend-eight-woad.vercel.app/</a></p>
