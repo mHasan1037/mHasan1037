@@ -99,7 +99,7 @@
 <br></br>
 ## Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats-git-masterrstaa-ricka.vercel.app/api/top-langs/?username=mHasan1037&layout=compact&langs_count=10&theme=tokyonight)
 
 <br></br>
 <h3 style="margin: 10px 0">Portfolio: <a href="https://mhasan1037.github.io/portfolio/">https://mhasan1037.github.io/portfolio/</a></h3>
